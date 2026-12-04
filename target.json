@@ -1,0 +1,11 @@
+{
+    "include": [
+        {
+            "keyboard": "ogm12_lakshmi",
+            "keymap": "vial",
+            "target": "uf2",
+            "flags": "",
+            "name": "ogm12_lakshmi_vial"
+        }
+    ]
+}
